@@ -15,5 +15,5 @@ RUN echo "root:00pp" | chpasswd
 EXPOSE $PORT
 
 CMD ["/bin/bash", "-c", "\
-    echo \"export PS1='\\[\\033[01;32m\\]$USERNAME@\\h\\[\\033[00m\\]:\\[\\033[01;34m\\]\\w\\[\\033[00m\\]\\$ '\" >> /root/.bashrc && \
+    echo \"export PS1='\\[\\033[01;32m\\]7ama@\\h\\[\\033[00m\\]:\\[\\033[01;34m\\]\\w\\[\\033[00m\\]\\$ '\" >> /root/.bashrc && \
     /bin/ttyd -p 555 -c 7ama:00pp /bin/bash"]
